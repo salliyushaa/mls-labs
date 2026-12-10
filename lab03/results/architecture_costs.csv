@@ -1,0 +1,4 @@
+architecture,params_torchinfo,thop_macs,thop_flops_2x_macs,latency_b1_median_ms,latency_b128_median_ms,test_accuracy
+MLP,235146,234752,469504,0.0202,0.0745,0.8776
+CNN,20490,1031744,2063488,0.0852,4.8105,0.8959
+Attention,70794,50816,101632,0.1499,4.2477,0.8397
