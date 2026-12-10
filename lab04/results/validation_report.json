@@ -1,0 +1,204 @@
+{
+  "row_count": 48842,
+  "column_count": 15,
+  "schema_type_checks": {
+    "age": {
+      "expected": "int",
+      "actual_dtype": "int64",
+      "passed": true
+    },
+    "workclass": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "fnlwgt": {
+      "expected": "int",
+      "actual_dtype": "int64",
+      "passed": true
+    },
+    "education": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "education-num": {
+      "expected": "int",
+      "actual_dtype": "int64",
+      "passed": true
+    },
+    "marital-status": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "occupation": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "relationship": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "race": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "sex": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "capital-gain": {
+      "expected": "int",
+      "actual_dtype": "int64",
+      "passed": true
+    },
+    "capital-loss": {
+      "expected": "int",
+      "actual_dtype": "int64",
+      "passed": true
+    },
+    "hours-per-week": {
+      "expected": "int",
+      "actual_dtype": "int64",
+      "passed": true
+    },
+    "native-country": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    },
+    "class": {
+      "expected": "category",
+      "actual_dtype": "category",
+      "passed": true
+    }
+  },
+  "range_violations": {
+    "age": {
+      "min_allowed": 17,
+      "max_allowed": 90,
+      "actual_min": 17.0,
+      "actual_max": 90.0,
+      "below_min_count": 0,
+      "above_max_count": 0,
+      "total_violations": 0
+    },
+    "hours-per-week": {
+      "min_allowed": 1,
+      "max_allowed": 99,
+      "actual_min": 1.0,
+      "actual_max": 99.0,
+      "below_min_count": 0,
+      "above_max_count": 0,
+      "total_violations": 0
+    },
+    "capital-gain": {
+      "min_allowed": 0,
+      "max_allowed": 99999,
+      "actual_min": 0.0,
+      "actual_max": 99999.0,
+      "below_min_count": 0,
+      "above_max_count": 0,
+      "total_violations": 0
+    },
+    "capital-loss": {
+      "min_allowed": 0,
+      "max_allowed": 4356,
+      "actual_min": 0.0,
+      "actual_max": 4356.0,
+      "below_min_count": 0,
+      "above_max_count": 0,
+      "total_violations": 0
+    }
+  },
+  "missing_values": {
+    "age": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "workclass": {
+      "question_mark_count": 0,
+      "nan_count": 2799,
+      "total_missing": 2799
+    },
+    "fnlwgt": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "education": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "education-num": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "marital-status": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "occupation": {
+      "question_mark_count": 0,
+      "nan_count": 2809,
+      "total_missing": 2809
+    },
+    "relationship": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "race": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "sex": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "capital-gain": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "capital-loss": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "hours-per-week": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    },
+    "native-country": {
+      "question_mark_count": 0,
+      "nan_count": 857,
+      "total_missing": 857
+    },
+    "class": {
+      "question_mark_count": 0,
+      "nan_count": 0,
+      "total_missing": 0
+    }
+  },
+  "exact_duplicate_rows": 52,
+  "feature_only_duplicate_rows": 57,
+  "label_quality_audit": {
+    "duplicate_feature_groups_with_conflicting_labels": 5,
+    "total_rows_in_conflicting_groups": 10,
+    "random_sample_size": 50,
+    "random_sample_impossible_values_found": 0
+  }
+}

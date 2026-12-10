@@ -1,0 +1,41 @@
+dataset:
+  name: adult
+  version: 2
+  target: class
+  random_state: 42
+  test_size: 0.3
+schema:
+  ranges:
+    age:
+    - 17
+    - 90
+    hours-per-week:
+    - 1
+    - 99
+    capital-gain:
+    - 0
+    - 99999
+    capital-loss:
+    - 0
+    - 4356
+  missing_token: '?'
+preprocessing:
+  numeric_imputer: median
+  categorical_imputer: most_frequent
+  outlier_clip_quantiles:
+  - 0.01
+  - 0.99
+  drop_train_duplicates: true
+derived_features:
+- capital_net
+- hours_per_age
+artifacts:
+  preprocessor_path: lab04/results/preprocessor.joblib
+  validation_report_path: lab04/results/validation_report.json
+  audit_sample_path: lab04/results/audit_50_rows.csv
+  metrics_path: lab04/results/baseline_comparison.csv
+processed_data_sha256: b5dff1437b101988b3a28b06f629bd26c2d2a477957b7e69ac19597d918542c4
+processed_shapes:
+  train_rows: 34165
+  test_rows: 14653
+  feature_columns: 107
