@@ -1,0 +1,3 @@
+framework,median_train_time_ms,test_accuracy,relative_slowdown_vs_pytorch
+Custom Scalar Value Engine (Python),1232.819,0.7233,949.5x
+PyTorch Vectorized Autograd (C++/ATen),1.298,0.88,1.0x

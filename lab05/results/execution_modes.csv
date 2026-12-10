@@ -1,0 +1,4 @@
+execution_mode,median_latency_ms
+Eager Mode,0.13842
+TorchScript Traced (torch.jit.trace),0.0426
+torch.jit.trace (compile fallback: RuntimeError),0.04494

@@ -1,0 +1,5 @@
+graph(%self.1 : __torch__.SmallBenchmarkNet,
+      %x : Float(256, 64, strides=[64, 1], requires_grad=0, device=cpu)):
+  %net : __torch__.torch.nn.modules.container.Sequential = prim::GetAttr[name="net"](%self.1)
+  %57 : Tensor = prim::CallMethod[name="forward"](%net, %x)
+  return (%57)
