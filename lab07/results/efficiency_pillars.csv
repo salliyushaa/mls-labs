@@ -1,0 +1,5 @@
+variant,data_pillar,model_params_and_size,compute_flops_and_lat,energy_5x_test_wh,test_accuracy
+Baseline Teacher CNN,Fashion-MNIST 28x28 (1ch),"1,245,546 params | 4869.64 KB","118,067,328 FLOPs | 0.4314 ms",0.047077,0.9239
+Unstructured Pruned (90% Global),Fashion-MNIST 28x28 (1ch),"124,554 nz | 614.23 KB (sparse)","118,067,328 dense FLOPs | 0.5343 ms",0.046272,0.9314
+Structured Pruned (50% Filters),Fashion-MNIST 28x28 (1ch),"563,754 params | 2206.35 KB","30,133,888 FLOPs | 0.1768 ms",0.022844,0.9296
+Distilled Student CNN (~103k),Fashion-MNIST + Soft Logits (T=4),"105,866 params | 416.66 KB","2,234,112 FLOPs | 0.0709 ms",0.009571,0.8962

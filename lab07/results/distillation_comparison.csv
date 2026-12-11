@@ -1,0 +1,4 @@
+model,params,test_accuracy,dense_size_kb,latency_b1_ms,flops
+Oversized Teacher CNN,1245546,0.9239,4869.64,0.4314,118067328
+"Student CNN (Plain CE, No Teacher)",105866,0.8989,416.7,0.0663,2234112
+"Student CNN (Distilled, T=4, alpha=0.5)",105866,0.8962,416.66,0.0709,2234112
