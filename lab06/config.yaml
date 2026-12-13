@@ -1,0 +1,29 @@
+experiment_name: "Lab06_Training_Pipeline"
+run_name: "baseline_run"
+seed: 42
+
+data:
+  dataset: "CIFAR10"
+  data_dir: "data"
+  batch_size: 64
+  num_workers: 0
+
+model:
+  name: "Lab3CNN"
+  num_classes: 10
+
+training:
+  epochs: 5
+  grad_accum_steps: 1
+  optimizer: "Adam"
+  lr: 0.001
+  momentum: 0.9
+  scheduler: "CosineAnnealingLR"
+  step_size: 3
+  gamma: 0.1
+
+system:
+  profile: false
+  resume_from: null
+  save_dir: "lab06/results/checkpoints"
+  tracking_uri: "file:lab06/results/mlruns"
