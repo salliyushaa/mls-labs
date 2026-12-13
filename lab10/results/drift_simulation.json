@@ -1,0 +1,18 @@
+{
+  "normal_traffic": {
+    "n_recent": 50,
+    "ks_statistic": 0.13,
+    "ks_p_value": 0.368244,
+    "psi": 0.1252,
+    "drift_alert": false,
+    "alert_rule": "p < 0.01 or PSI > 0.2"
+  },
+  "shifted_traffic": {
+    "n_recent": 150,
+    "ks_statistic": 0.5627,
+    "ks_p_value": 0.0,
+    "psi": 1.7148,
+    "drift_alert": true,
+    "alert_rule": "p < 0.01 or PSI > 0.2"
+  }
+}

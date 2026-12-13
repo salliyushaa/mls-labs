@@ -1,0 +1,16 @@
+{
+  "model_artifact": "lab10/results/fashion_mnist_model.onnx",
+  "input_shape": [
+    1,
+    28,
+    28
+  ],
+  "input_dtype": "float32",
+  "input_range": [
+    -1.0,
+    1.0
+  ],
+  "output_classes": 10,
+  "baseline_accuracy_1000": 0.901,
+  "regression_threshold": 0.881
+}
