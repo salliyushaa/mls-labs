@@ -1,0 +1,5 @@
+threads,p50_latency_ms,measured_speedup,ideal_linear_speedup,parallel_efficiency_pct
+1,4.9928,1.0,1,100.0
+2,3.4401,1.451,2,72.6
+4,2.7497,1.816,4,45.4
+8,3.2251,1.548,8,19.4

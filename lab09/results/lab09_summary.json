@@ -1,0 +1,165 @@
+{
+  "cpu_brand": "Apple M3",
+  "logical_cores": 8,
+  "task2_single_sample": {
+    "first_cold_ms": 1.1948,
+    "warmup_mean_ms": 0.2772,
+    "p50_ms": 0.1967,
+    "p95_ms": 0.3689,
+    "p99_ms": 0.4196,
+    "mean_ms": 0.2109,
+    "std_ms": 0.095,
+    "throughput_img_s": 5082.6
+  },
+  "task3_batch_scaling": [
+    {
+      "batch_size": 1,
+      "p50_latency_ms": 0.3294,
+      "p95_latency_ms": 9.6746,
+      "throughput_img_s": 3035.5
+    },
+    {
+      "batch_size": 2,
+      "p50_latency_ms": 0.3439,
+      "p95_latency_ms": 0.621,
+      "throughput_img_s": 5815.0
+    },
+    {
+      "batch_size": 4,
+      "p50_latency_ms": 0.4781,
+      "p95_latency_ms": 1.0055,
+      "throughput_img_s": 8366.0
+    },
+    {
+      "batch_size": 8,
+      "p50_latency_ms": 0.7168,
+      "p95_latency_ms": 1.1961,
+      "throughput_img_s": 11160.8
+    },
+    {
+      "batch_size": 16,
+      "p50_latency_ms": 1.9353,
+      "p95_latency_ms": 2.249,
+      "throughput_img_s": 8267.3
+    },
+    {
+      "batch_size": 32,
+      "p50_latency_ms": 3.1744,
+      "p95_latency_ms": 3.89,
+      "throughput_img_s": 10080.5
+    },
+    {
+      "batch_size": 64,
+      "p50_latency_ms": 5.1786,
+      "p95_latency_ms": 6.1955,
+      "throughput_img_s": 12358.5
+    },
+    {
+      "batch_size": 128,
+      "p50_latency_ms": 8.9935,
+      "p95_latency_ms": 10.594,
+      "throughput_img_s": 14232.5
+    }
+  ],
+  "task4_thread_scaling": [
+    {
+      "threads": 1,
+      "p50_latency_ms": 4.9928,
+      "measured_speedup": 1.0,
+      "ideal_linear_speedup": 1,
+      "parallel_efficiency_pct": 100.0
+    },
+    {
+      "threads": 2,
+      "p50_latency_ms": 3.4401,
+      "measured_speedup": 1.451,
+      "ideal_linear_speedup": 2,
+      "parallel_efficiency_pct": 72.6
+    },
+    {
+      "threads": 4,
+      "p50_latency_ms": 2.7497,
+      "measured_speedup": 1.816,
+      "ideal_linear_speedup": 4,
+      "parallel_efficiency_pct": 45.4
+    },
+    {
+      "threads": 8,
+      "p50_latency_ms": 3.2251,
+      "measured_speedup": 1.548,
+      "ideal_linear_speedup": 8,
+      "parallel_efficiency_pct": 19.4
+    }
+  ],
+  "task5_roofline": {
+    "gemm": [
+      {
+        "matrix_n": 128,
+        "median_time_ms": 0.004,
+        "achieved_gflops": 1037.7,
+        "arithmetic_intensity_flop_byte": 21.33
+      },
+      {
+        "matrix_n": 256,
+        "median_time_ms": 0.0241,
+        "achieved_gflops": 1390.85,
+        "arithmetic_intensity_flop_byte": 42.67
+      },
+      {
+        "matrix_n": 512,
+        "median_time_ms": 0.1678,
+        "achieved_gflops": 1599.61,
+        "arithmetic_intensity_flop_byte": 85.33
+      },
+      {
+        "matrix_n": 1024,
+        "median_time_ms": 1.6742,
+        "achieved_gflops": 1282.72,
+        "arithmetic_intensity_flop_byte": 170.67
+      },
+      {
+        "matrix_n": 2048,
+        "median_time_ms": 12.7929,
+        "achieved_gflops": 1342.92,
+        "arithmetic_intensity_flop_byte": 341.33
+      }
+    ],
+    "elementwise_add": {
+      "num_elements": 16777216,
+      "median_time_ms": 2.892,
+      "achieved_bandwidth_gb_s": 69.62,
+      "achieved_gflops": 5.8,
+      "arithmetic_intensity_flop_byte": 0.0833
+    }
+  },
+  "task6_carbon": {
+    "training": {
+      "stage": "Training (2 epochs, 12,000 samples, bs=64)",
+      "duration_sec": 7.4679,
+      "energy_kwh": 6.585280109769769e-06,
+      "emissions_kg_co2eq": 4.1699837533492915e-06
+    },
+    "inference": {
+      "stage": "Inference (12800 samples, bs=64)",
+      "duration_sec": 0.9071,
+      "energy_kwh": 7.853357293672031e-07,
+      "emissions_kg_co2eq": 4.972965732357354e-07,
+      "energy_per_1k_samples_wh": 6.1e-05
+    }
+  },
+  "task7_framework_comparison": {
+    "trials": 5,
+    "reps_per_trial": 100,
+    "threads": 4,
+    "pytorch_p50_mean_ms": 0.1011,
+    "pytorch_p50_std_ms": 0.0139,
+    "pytorch_p95_mean_ms": 0.1836,
+    "onnx_p50_mean_ms": 0.0492,
+    "onnx_p50_std_ms": 0.0015,
+    "onnx_p95_mean_ms": 0.0753,
+    "diff_ms": 0.0518,
+    "speedup_ratio": 2.052,
+    "combined_std_ms": 0.014,
+    "exceeds_run_to_run_variation": true
+  }
+}
