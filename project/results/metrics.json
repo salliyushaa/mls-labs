@@ -1,0 +1,14 @@
+{
+  "project_stage": "Lab 08 Baseline Milestone",
+  "dataset": "UCI Adult (OpenML v2)",
+  "model": "LogisticRegression(max_iter=1000, random_state=42)",
+  "train_samples": 34165,
+  "test_samples": 14653,
+  "processed_features": 107,
+  "train_data_sha256": "47ae3d45ebf3d57001a995eaa7e3842f552e364b5342e5f9a6d816fc192f867f",
+  "test_accuracy": 0.8578,
+  "test_f1": 0.6696,
+  "test_precision": 0.7537,
+  "test_recall": 0.6024,
+  "test_roc_auc": 0.9096
+}

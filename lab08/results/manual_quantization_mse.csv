@@ -1,0 +1,4 @@
+bit_width,per_tensor_mse,per_channel_mse,per_tensor_to_channel_error_ratio
+8-bit (qmax=127),5.790416e-07,1.018539e-07,5.69x
+4-bit (qmax=7),1.416868e-04,3.293587e-05,4.3x
+2-bit (qmax=1),4.399913e-04,3.875591e-04,1.14x

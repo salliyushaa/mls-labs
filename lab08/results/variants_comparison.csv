@@ -1,0 +1,9 @@
+variant,test_accuracy,size_kb,latency_b1_ms
+1. Baseline (FP32),0.9128,4292.18,0.1876
+2. Pruned (75% Global FP32),0.9235,4292.18,0.1847
+3. Distilled Student (FP32),0.8898,416.38,0.1161
+"4. Dynamic Quant (INT8 Linear, qnnpack)",0.9125,1348.98,0.282
+"5. Static Quant (INT8 Full, qnnpack)",0.9132,1080.39,0.2968
+"6. Pruned + Static Quant (INT8, qnnpack)",0.9228,1080.39,0.2995
+"7. Distilled + Static Quant (INT8, qnnpack)",0.8896,109.66,0.169
+8. Baseline ONNX Runtime (FP32 CPU),0.9128,4290.92,0.1624
