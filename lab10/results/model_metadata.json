@@ -12,5 +12,5 @@
   ],
   "output_classes": 10,
   "baseline_accuracy_1000": 0.901,
-  "regression_threshold": 0.881
+  "regression_threshold": 0.950
 }
